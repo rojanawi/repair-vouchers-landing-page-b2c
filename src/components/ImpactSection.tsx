@@ -8,7 +8,7 @@ export default function ImpactSection() {
           <div className="lg:col-span-7">
             <div className="rounded-[2rem] overflow-hidden shadow-lg border border-stone-200/80 bg-stone-200">
               <img
-                src="/images/impact-community.jpg"
+                src="./images/impact-community.jpg"
                 alt="Happy customer picking up her freshly restored sage-green bicycle from a local neighborhood repair shop owner"
                 className="w-full aspect-[16/10] object-cover"
               />

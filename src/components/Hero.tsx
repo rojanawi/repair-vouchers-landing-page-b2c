@@ -73,7 +73,7 @@ export default function Hero({ onBuyClick }: HeroProps) {
             <div className="relative">
               <div className="rounded-[2rem] overflow-hidden shadow-[0_28px_64px_-24px_rgba(20,61,48,0.28)] border border-stone-200/80 bg-stone-200">
                 <img
-                  src="/images/hero-gifting.jpg"
+                  src="./images/hero-gifting.jpg"
                   alt="Two people sharing a botanical cotton-paper RepairGift envelope tied with twine over coffee"
                   className="w-full aspect-[4/3] object-cover"
                 />

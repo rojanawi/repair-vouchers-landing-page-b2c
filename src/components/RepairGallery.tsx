@@ -3,21 +3,21 @@ import { Leaf } from 'lucide-react';
 const categories = [
   {
     title: 'Electronics & Cameras',
-    image: '/images/cat-electronics.jpg',
+    image: './images/cat-electronics.jpg',
     imageAlt: 'Craftsperson repairing a classic silver analog camera beside a laptop on a walnut desk',
     examples: 'Laptop batteries, cracked phone screens, headphones, vintage cameras',
     co2: '45–120 kg CO₂e saved',
   },
   {
     title: 'Footwear, Leather & Textiles',
-    image: '/images/cat-fashion.jpg',
+    image: './images/cat-fashion.jpg',
     imageAlt: 'Cobbler hand-stitching a cognac leather boot next to a folded cream wool sweater',
     examples: 'Resoling leather boots, zipper replacements, winter coats, knitwear mending',
     co2: '12–28 kg CO₂e saved',
   },
   {
     title: 'Home Appliances & Bicycles',
-    image: '/images/cat-home.jpg',
+    image: './images/cat-home.jpg',
     imageAlt: 'Restored copper espresso machine, stand mixer, and commuter bicycle in a sunlit repair studio',
     examples: 'Espresso machines, kitchen mixers, vacuums, commuter & e-bike tune-ups',
     co2: '25–65 kg CO₂e saved',
